@@ -29,10 +29,10 @@ dependencies:
   # Media: capture & playback for the training/gallery video flows
   image_picker: ^1.1.2
   video_player: ^2.9.1
-  awesome_notifications: ^0.10.0
+  awesome_notifications: ^0.12.0
 
   # Formatting
-  intl: ^0.19.0
+  intl: ^0.20.0
 
   # Icons
   cupertino_icons: ^1.0.8
@@ -45,4 +45,6 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - assets/videos/
+    - assets/videos/images
+    
+    
